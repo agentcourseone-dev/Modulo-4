@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso de Fotografía - Módulo 4: Flujo de Trabajo y Edición</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        .container {
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .lesson {
+            display: none;
+        }
+        .lesson.active {
+            display: block;
+        }
+        h1, h2, h3 {
+            color: #2c3e50;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #f4f4f4;
+        }
+        ul {
+            margin: 15px 0;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .navigation {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 30px;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+        button {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        button:hover {
+            background-color: #2980b9;
+        }
+        button:disabled {
+            background-color: #bdc3c7;
+            cursor: not-allowed;
+        }
+        .counter {
+            text-align: center;
+            font-weight: bold;
+            color: #7f8c8d;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="counter" id="counter">Lección 1 de 12</div>
+
+    <!-- LECCIÓN 1 -->
+    <div class="lesson active" id="lesson-1">
+        <h2>Lección 1: Formatos de Archivo (RAW vs. JPEG)</h2>
+        <p>El proceso fotográfico digital no concluye en el momento en que se presiona el botón del obturador, sino que se extiende directamente hacia la selección del formato de almacenamiento en el que la cámara registrará los datos capturados por el sensor. Comprender las diferencias técnicas fundamentales entre los archivos RAW y los archivos JPEG es una decisión crítica que condicionará por completo el margen de maniobra, la calidad tonal y las posibilidades de corrección durante la posterior fase de edición digital.</p>
+        <p>Un archivo JPEG es una imagen comprimida procesada internamente por el software de la cámara, la cual descarta una gran cantidad de información lumínica para ofrecer archivos ligeros y listos para compartir de inmediato. En contraposición, un archivo RAW representa el negativo digital bruto, conteniendo la totalidad de los datos capturados por los fotositos del sensor sin compresión destructiva, permitiendo recuperar detalles en sombras profundas y altas luces que de otro modo se perderían de forma irreversible en el formato comprimido.</p>
+        <ul>
+            <li>Naturaleza de los datos brutos almacenados en el formato RAW.</li>
+            <li>Compresión con pérdida y procesamiento automático en el formato JPEG.</li>
+            <li>Importancia del rango dinámico ampliado para corregir errores de exposición.</li>
+            <li>Gestión del espacio de almacenamiento en tarjetas de memoria y discos.</li>
+        </ul>
+        <table>
+            <tr>
+                <th>Característica Técnica</th>
+                <th>Formato RAW (Negativo Digital)</th>
+                <th>Formato JPEG (Comprimido)</th>
+            </tr>
+            <tr>
+                <td>Procesamiento Interno</td>
+                <td>Ninguno (Datos directos del sensor sin alterar)</td>
+                <td>Procesado y optimizado por el software de la cámara</td>
+            </tr>
+            <tr>
+                <td>Profundidad de Color</td>
+                <td>14 bits por canal (Billones de tonos posibles)</td>
+                <td>8 bits por canal (16.7 millones de tonos estándar)</td>
+            </tr>
+            <tr>
+                <td>Peso del Archivo</td>
+                <td>Muy pesado (Requiere software de revelado)</td>
+                <td>Ligero y compatible universalmente en la web</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- LECCIÓN 2 -->
+    <div class="lesson" id="lesson-2">
+        <h2>Lección 2: Organización y Gestión de Archivos</h2>
+        <p>A medida que un fotógrafo avanza en su carrera profesional, el volumen de archivos digitales generados crece exponencialmente, convirtiendo la gestión y el almacenamiento de datos en una disciplina tan importante como la propia técnica de captura. Contar con un sistema estructurado de catalogación, nombrado de carpetas y copias de seguridad garantiza no solo la integridad física de las obras fotográficas frente a fallos de hardware, sino también la eficiencia operativa en el flujo de trabajo diario.</p>
+        <p>Una metodología profesional de organización parte de la creación de una jerarquía lógica de carpetas basada en fechas, proyectos o géneros, acompañada por el uso de programas de catálogo como Adobe Lightroom. Asimismo, implementar la regla de respaldo conocida como 3-2-1 asegura que las imágenes críticas sobrevivan ante cualquier eventualidad catastrófica, manteniendo copias primarias en discos de trabajo y respaldos redundantes en la nube o unidades externas independientes.</p>
+        <table>
+            <tr>
+                <th>Nivel de Respaldo (Estrategia 3-2-1)</th>
+                <th>Definición Operativa</th>
+                <th>Propósito de Seguridad</th>
+            </tr>
+            <tr>
+                <td>3 Copias Totales</td>
+                <td>Mantener el archivo original y al menos dos duplicados</td>
+                <td>Minimiza el riesgo de pérdida por fallo simultáneo</td>
+            </tr>
+            <tr>
+                <td>2 Soporte Diferentes</td>
+                <td>Almacenar en discos duros internos y unidades externas</td>
+                <td>Protege ante problemas mecánicos específicos de un soporte</td>
+            </tr>
+            <tr>
+                <td>1 Copia Remota (Cloud)</td>
+                <td>Resguardo cifrado en servidores externos en la nube</td>
+                <td>Previene la pérdida total ante robos, incendios o desastres</td>
+            </tr>
+        </table>
+        <ul>
+            <li>Creación de estructuras lógicas de carpetas orientadas a proyectos.</li>
+            <li>Uso de palabras clave, metadatos y valoraciones de estrellas en catálogos.</li>
+            <li>Importancia de la implementación rigurosa de la regla de respaldo 3-2-1.</li>
+            <li>Optimización de unidades de estado sólido (SSD) para flujos rápidos.</li>
+        </ul>
+    </div>
+
+    <!-- LECCIÓN 3 -->
+    <div class="lesson" id="lesson-3">
+        <h2>Lección 3: Introducción al Revelado con Adobe Lightroom</h2>
+        <p>El revelado digital contemporáneo representa la evolución natural del proceso químico que antiguamente se realizaba en los cuartos oscuros. En esta etapa, programas especializados como Adobe Lightroom actúan como la mesa de trabajo principal del fotógrafo, permitiendo interpretar los datos contenidos en los archivos RAW para optimizar la exposición, corregir desviaciones cromáticas y potenciar la expresividad estética de la imagen original sin alterar destructivamente los píxeles base.</p>
+        <p>El flujo de trabajo dentro del módulo de revelado de Lightroom se estructura de manera lógica y secuencial, comenzando por las correcciones ópticas básicas (perfiles de lente y aberraciones cromáticas), continuando con la nivelación del horizonte y el encuadre, y avanzando hacia el panel de ajustes globales. En este último se controlan parámetros fundamentales como la exposición general, la recuperación de altas luces, el levantamiento de sombras y la modulación del contraste tonal para guiar la atención del espectador.</p>
+        <table>
+            <tr>
+                <th>Panel de Ajustes Globales</th>
+                <th>Parámetro Principal</th>
+                <th>Efecto Directo sobre la Imagen RAW</th>
+            </tr>
+            <tr>
+                <td>Exposición y Contraste</td>
+                <td>Desplazamiento del tono medio general</td>
+                <td>Equilibra la luminosidad global y separa los planos tonales</td>
+            </tr>
+            <tr>
+                <td>Altas Luces y Sombras</td>
+                <td>Compresión de extremos lumínicos</td>
+                <td>Recupera información oculta en zonas muy claras u oscuras</td>
+            </tr>
+            <tr>
+                <td>Blancos y Negros</td>
+                <td>Establecimiento de los puntos de anclaje extremos</td>
+                <td>Aporta pegada visual, profundidad y definición de contraste</td>
+            </tr>
+        </table>
+        <ul>
+            <li>Comprensión del concepto de edición no destructiva basada en metadatos.</li>
+            <li>Uso secuencial del panel de ajustes básicos para equilibrar la luz.</li>
+            <li>Aplicación de correcciones de perfil de lente y eliminación de viñeteo óptico.</li>
+            <li>Evaluación analítica del histograma durante todo el proceso de revelado.</li>
+        </ul>
+    </div>
+
+    <!-- LECCIÓN 4 -->
+    <div class="lesson" id="lesson-4">
+        <h2>Lección 4: Ajustes Locales y Herramientas de Máscaras</h2>
+        <p>Si bien los ajustes globales permiten equilibrar la exposición general de una fotografía, las imágenes complejas a menudo requieren intervenciones quirúrgicas y selectivas para guiar la mirada del espectador hacia el motivo principal de la narrativa. Para lograrlo, los programas modernos de revelado digital incorporan un potente sistema de herramientas de enmascaramiento local, permitiendo aislar zonas específicas del encuadre para aplicar modificaciones independientes sin afectar al resto de la composición visual.</p>
+        <p>Estas herramientas incluyen pinceles de ajuste manual, filtros graduados lineales para simular degradados de luz natural, filtros radiales para crear viñetas focales de atención, y máscaras inteligentes basadas en inteligencia artificial capaces de detectar automáticamente sujetos, fondos, rostros, cielos o prendas de vestir. El dominio de estas máscaras permite al fotógrafo oscurecer el fondo, iluminar sutilmente los ojos del modelo o saturar selectivamente un elemento clave del paisaje.</p>
+        <table>
+            <tr>
+                <th>Herramienta de Máscara Local</th>
+                <th>Forma de Aplicación Geométrica</th>
+                <th>Caso de Uso Habitual en Revelado</th>
+            </tr>
+            <tr>
+                <td>Filtro Graduado Lineal</td>
+                <td>Franja de transición suave y progresiva</td>
+                <td>Oscurecer un cielo sobreexpuesto en paisajes naturales</td>
+            </tr>
+            <tr>
+                <td>Pincel de Ajuste Libre</td>
+                <td>Trazado manual directo con cursor sobre el área</td>
+                <td>Aportar brillo selectivo y nitidez en los ojos del retrato</td>
+            </tr>
+            <tr>
+                <td>Máscara de IA (Sujeto / Cielo)</td>
+                <td>Detección algorítmica automática de formas</td>
+                <td>Separar instantáneamente al protagonista del fondo circundante</td>
+            </tr>
+        </table>
+        <ul>
+            <li>Aplicación precisa de modificaciones locales sin alterar el fondo global.</li>
+            <li>Uso de filtros degradados para equilibrar cielos complejos en exteriores.</li>
+            <li>Explotación de la inteligencia artificial para selecciones automáticas de sujetos.</li>
+            <li>Control de la densidad y opacidad de las máscaras mediante fundidos suaves.</li>
+        </ul>
+    </div>
+
+    <!-- LECCIÓN 5 -->
+    <div class="lesson" id="lesson-5">
+        <h2>Lección 5: Corrección de Color y Curvas de Tonos</h2>
+        <p>El color es el vehículo emocional más potente dentro de la narrativa fotográfica posterior a la captura. Una vez establecida la correcta exposición de la imagen, la fase de calibración cromática y el uso avanzado de las curvas de tonos permiten dotar a la obra de una atmósfera estética distintiva y personal. Las curvas de tonos, en particular, ofrecen un control matemático absoluto sobre la distribución de la luminosidad y los canales de color individuales mediante una representación gráfica cartesiana.</p>
+        <p>Modificar la curva de tonos permite desde un sutil incremento del contraste general mediante la clásica curva en forma de S hasta la aplicación de estéticas cinematográficas retro mediante el levantamiento intencional del punto negro (curva lavada o mate). Asimismo, el uso de herramientas de gradación de color (Color Grading) en sombras, tonos medios y altas luces posibilita la creación de esquemas cromáticos complementarios complejos que refuerzan el mensaje emocional de la fotografía.</p>
+        <table>
+            <tr>
+                <th>Modificación en Curva de Tonos</th>
+                <th>Acción Geométrica en el Gráfico</th>
+                <th>Resultado Estético Obtenido</th>
+            </tr>
+            <tr>
+                <td>Curva en Forma de "S"</td>
+                <td>Elevar altas luces y descender sombras sutilmente</td>
+                <td>Incrementa el contraste visual y la pegada de la imagen</td>
+            </tr>
+            <tr>
+                <td>Elevación del Punto Negro (Mate)</td>
+                <td>Desplazar hacia arriba el extremo inferior de la curva</td>
+                <td>Genera una estética vintage, suave o estilo cine analógico</td>
+            </tr>
+            <tr>
+                <td>Canales RGB Individuales</td>
+                <td>Alteración independiente de canales rojo, verde y azul</td>
+                <td>Aporta tintes cromáticos específicos en luces y sombras</td>
+            </tr>
+        </table>
+        <ul>
+            <li>Dominio analítico de la representación gráfica en la curva de tonos.</li>
+            <li>Creación de estéticas cinematográficas mediante la gradación de color trinitaria.</li>
+            <li>Manipulación independiente de canales cromáticos para virados creativos.</li>
+            <li>Mantenimiento de la fidelidad en los tonos de piel humanos durante el proceso.</li>
+        </ul>
+    </div>
+
+    <!-- LECCIÓN 6 -->
+    <div class="lesson" id="lesson-6">
+        <h2>Lección 6: Retoque Avanzado y Limpieza con Adobe Photoshop</h2>
+        <p>Cuando los ajustes globales y locales de revelado resultan insuficientes para solucionar imperfecciones físicas complejas, elementos molestos en el fondo o defectos superficiales en la piel, el flujo de trabajo fotográfico migra hacia un software de edición por capas y manipulación de píxeles como Adobe Photoshop. Este entorno ofrece un control absoluto y milimétrico sobre cada componente visual de la imagen, permitiendo intervenciones de nivel quirúrgico que transforman un archivo fotográfico en una pieza comercial perfecta.</p>
+        <p>El uso de herramientas de clonación y restauración basadas en contenido, combinado con la manipulación mediante capas de trabajo no destructivas, permite eliminar distracciones urbanas, limpiar motas de polvo en el sensor o corregir arrugas y texturas cutáneas no deseadas sin comprometer la integridad de la base fotográfica original. La regla de oro en esta disciplina radica en la sutileza, asegurando que las modificaciones pasen completamente desapercibidas ante el ojo crítico del espectador.</p>
+        <table>
+            <tr>
+                <th>Herramienta de Retoque</th>
+                <th>Modo de Operación en Photoshop</th>
+                <th>Aplicación Profesional Habitual</th>
+            </tr>
+            <tr>
+                <td>Pincel Corrector Puntual</td>
+                <td>Muestreo automático inteligente circundante</td>
+                <td>Eliminación rápida de imperfecciones y motas de polvo</td>
+            </tr>
+            <tr>
+                <td>Tampón de Clonar</td>
+                <td>Copia directa de un píxel de referencia seleccionado</td>
+                <td>Reconstrucción de texturas complejas y fondos regulares</td>
+            </tr>
+            <tr>
+                <td>Relleno según el Contenido</td>
+                <td>Análisis algorítmico del entorno para borrar objetos</td>
+                <td>Eliminación de elementos distractores masivos en el fondo</td>
+            </tr>
+        </table>
+        <ul>
+            <li>Transición operativa fluida entre Lightroom y el entorno de Photoshop.</li>
+            <li>Uso responsable y limpio de herramientas de clonación y corrección.</li>
+            <li>Eliminación de distracciones espaciales en fondos complejos urbanos o naturales.</li>
+            <li>Mantenimiento de la textura natural orgánica frente al retoque excesivo.</li>
+        </ul>
+    </div>
+
+    <!-- LECCIÓN 7 -->
+    <div class="lesson" id="lesson-7">
+        <h2>Lección 7: Retoque de Piel y Frecuencia de Separación</h2>
+        <p>El retrato profesional de moda, belleza o comercial exige un tratamiento especializado de la piel que elimine las imperfecciones superficiales sin destruir la textura natural porosa y orgánica del rostro humano. Uno de los mayores errores de los principiantes es el uso excesivo de desenfoques globales que otorgan un aspecto plástico y artificial a la piel, conocido comúnmente como efecto de piel de porcelana, el cual arruina por completo la credibilidad técnica y estética del retrato fotográfico.</p>
+        <p>Para evitar este defecto, la industria del retoque avanzado utiliza de manera estándar la técnica de frecuencia de separación. Este método avanzado descompone la imagen fotográfica en dos capas independientes: una capa superior de alta frecuencia que contiene exclusivamente la textura y los poros finos, y una capa inferior de baja frecuencia que aloja los tonos, volúmenes, luces y sombras del rostro. Al trabajar ambos componentes por separado, es posible corregir manchas e irregularidades tonales sin alterar la textura cutánea real.</p>
+        <table>
+            <tr>
+                <th>Capa de Frecuencia</th>
+                <th>Componente Visual Alojado</th>
+                <th>Operación de Edición Permitida</th>
+            </tr>
+            <tr>
+                <td>Capa de Alta Frecuencia</td>
+                <td>Texturas finas, poros, vellos y detalles milimétricos</td>
+                <td>Limpieza de imperfecciones puntuales con pincel mezclador</td>
+            </tr>
+            <tr>
+                <td>Capa de Baja Frecuencia</td>
+                <td>Tonos cromáticos generales, volúmenes y sombras</td>
+                <td>Suavizado de transiciones lumínicas y manchas de color</td>
+            </tr>
+            <tr>
+                <td>Capa de Corrección Global</td>
+                <td>Fusión general de ambas frecuencias con máscara</td>
+                <td>Ajustes finos de acabado y control de opacidad final</td>
+            </tr>
+        </table>
+        <ul>
+            <li>Descomposición matemática de la imagen en texturas y tonos independientes.</li>
+            <li>Conservación rigurosa de los poros naturales de la piel durante el retoque.</li>
+            <li>Corrección de sombras y manchas tonales sin afectar la nitidez superficial.</li>
+            <li>Uso de capas de ajuste de opacidad para garantizar resultados sutiles.</li>
+        </ul>
+    </div>
+
+    <!-- LECCIÓN 8 -->
+    <div class="lesson" id="lesson-8">
+        <h2>Lección 8: Uso de Capas, Máscaras y Objetos Inteligentes</h2>
+        <p>El pilar fundamental sobre el cual se sustenta la edición profesional no destructiva en Photoshop es el sistema de capas de trabajo combinadas con máscaras vectoriales o de píxeles. Trabajar directamente sobre la imagen original (edición destructiva) es una práctica obsoleta que limita la flexibilidad creativa; el uso de capas independientes permite apilar modificaciones, ajustar opacidades y rectificar errores en cualquier momento del proceso creativo sin comprometer la información visual base del archivo.</p>
+        <p>Complementariamente, el concepto de objeto inteligente permite encapsular archivos RAW o capas múltiples dentro de un contenedor protegido que conserva todos los datos originales intactos, permitiendo reescalar elementos sin pérdida de calidad o modificar los parámetros de un filtro aplicado en cualquier momento posterior. Combinar objetos inteligentes con máscaras de capa ofrece un control creativo ilimitado, permitiendo fundir múltiples exposiciones o elementos gráficos con total precisión técnica.</p>
+        <table>
+            <tr>
+                <th>Elemento de Edición</th>
+                <th>Naturaleza Técnica</th>
+                <th>Ventaja Operativa Principal</th>
+            </tr>
+            <tr>
+                <td>Capa de Ajuste Independiente</td>
+                <td>Modificación flotante situada sobre el fondo base</td>
+                <td>Permite alterar color o luz sin alterar píxeles originales</td>
+            </tr>
+            <tr>
+                <td>Máscara de Capa (Blanco y Negro)</td>
+                <td>Control de opacidad mediante pintura de tonos</td>
+                <td>Oculta o revela el efecto de la capa de manera selectiva</td>
+            </tr>
+            <tr>
+                <td>Objeto Inteligente (Smart Object)</td>
+                <td>Contenedor protegido de datos originales de imagen</td>
+                <td>Permite transformaciones no destructivas y edición diferida</td>
+            </tr>
+        </table>
+        <ul>
+            <li>Implementación estricta de flujos de trabajo no destructivos basados en capas.</li>
+            <li>Control selectivo de efectos mediante el uso avanzado de máscaras de pincel.</li>
+            <li>Protección de archivos originales mediante la conversión a objetos inteligentes.</li>
+            <li>Gestión ordenada de grupos y nombres de capas en proyectos complejos.</li>
+        </ul>
+    </div>
+
+    <!-- LECCIÓN 9 -->
+    <div class="lesson" id="lesson-9">
+        <h2>Lección 9: Fusión de Exposiciones y HDR Digital</h2>
+        <p>En numerosas disciplinas fotográficas, como el paisaje complejo o la arquitectura de interiores, el contraste extremo existente entre las zonas de luz solar directa y las sombras profundas supera con creces el rango dinámico máximo que incluso el mejor sensor digital moderno es capaz de registrar en un único archivo RAW. Cuando la toma presenta altas luces quemadas y sombras empastadas irrecuperables, la solución técnica adecuada radica en la técnica de fusión de exposiciones mediante horquillado (bracketing).</p>
+        <p>Este procedimiento consiste en capturar una serie de múltiples disparos consecutivos desde el trípode variando únicamente la velocidad de obturación: una foto optimizada para las luces altas, otra para los tonos medios y una tercera para recuperar el detalle en las sombras más oscuras. Posteriormente, estas imágenes se combinan en postproducción mediante la creación de archivos HDR (High Dynamic Range) o máscaras de fusión manual, logrando una imagen final equilibrada que refleja fielmente la riqueza lumínica percibida por el ojo humano.</p>
+        <table>
+            <tr>
+                <th>Fotograma del Bracketing</th>
+                <th>Parámetro de Exposición Aplicado</th>
+                <th>Información Clave Aportada al Conjunto</th>
+            </tr>
+            <tr>
+                <td>Fotograma Subexpuesto (-2 EV)</td>
+                <td>Velocidad rápida para oscurecer la escena</td>
+                <td>Recupera el detalle absoluto en cielos y altas luces</td>
+            </tr>
+            <tr>
+                <td>Fotograma Base Estándar (0 EV)</td>
+                <td>Exposición equilibrada medida por el exposímetro</td>
+                <td>Define los tonos medios principales y la estructura visual</td>
+            </tr>
+            <tr>
+                <td>Fotograma Superexpuesto (+2 EV)</td>
+                <td>Velocidad lenta para iluminar las zonas oscuras</td>
+                <td>Extrae la información oculta en sombras profundas y rincones</td>
+            </tr>
+        </table>
+        <ul>
+            <li>Planificación de tomas múltiples mediante horquillado de exposición en trípode.</li>
+            <li>Fusión digital avanzada de archivos para ampliar el rango dinámico visual.</li>
+            <li>Evitación del efecto estético exagerado o artificial (estilo HDR desaturado).</li>
+            <li>Alineación automática de fotogramas para corregir microvibraciones de pulso.</li>
+        </ul>
+    </div>
+
+    <!-- LECCIÓN 10 -->
+    <div class="lesson" id="lesson-10">
+        <h2>Lección 10: Exportación y Preparación para el Destino</h2>
+        <p>La fase final del proceso de revelado y edición digital consiste en la exportación de los archivos optimizados según el destino final que vayan a tener. Una fotografía destinada a ser publicada en una plataforma de redes sociales requiere unos parámetros técnicos radicalmente distintos a los exigidos por un archivo preparado para impresión fine art en papel de algodón de alta gama. Desconocer estas diferencias técnicas puede arruinar el resultado visual tras la compresión web o la impresión física.</p>
+        <p>Para la visualización en pantallas digitales, los archivos deben exportarse en espacios de color estándar como sRGB, ajustando la resolución a 72 píxeles por pulgada y redimensionando las dimensiones físicas en píxeles al tamaño óptimo admitido por la plataforma receptora para evitar que el algoritmo de compresión web distorsione la nitidez. En contraste, para la impresión gráfica, se exigen perfiles de color amplios como Adobe RGB o ProPhoto, resoluciones de 300 ppp y formatos sin compresión destructiva como TIFF.</p>
+        <table>
+            <tr>
+                <th>Destino Final de la Obra</th>
+                <th>Espacio de Color Recomendado</th>
+                <th>Resolución y Formato Óptimo</th>
+            </tr>
+            <tr>
+                <td>Redes Sociales y Web (Pantallas)</td>
+                <td>sRGB IEC61966-2.1</td>
+                <td>72 ppp, formato JPEG optimizado en píxeles exactos</td>
+            </tr>
+            <tr>
+                <td>Impresión Fotográfica Fine Art</td>
+                <td>Adobe RGB (1998) o ProPhoto RGB</td>
+                <td>300 ppp, formato TIFF sin pérdida o PDF de alta calidad</td>
+            </tr>
+            <tr>
+                <td>Proyección Digital en Sala</td>
+                <td>sRGB con compensación de gamma</td>
+                <td>Resolución nativa del proyector (ej. 4K) en JPEG limpio</td>
+            </tr>
+        </table>
+        <ul>
+            <li>Diferenciación técnica entre espacios de color sRGB y Adobe RGB.</li>
+            <li>Optimización de dimensiones y peso para evitar compresión agresiva en web.</li>
+            <li>Preparación de archivos maestros en alta resolución para soportes impresos.</li>
+            <li>Aplicación de enfoque de salida específico según el medio de destino.</li>
+        </ul>
+    </div>
+
+    <!-- LECCIÓN 11 -->
+    <div class="lesson" id="lesson-11">
+        <h2>Lección 11: Creación del Portafolio Profesional</h2>
+        <p>El portafolio fotográfico constituye la carta de presentación fundamental y el escaparate comercial definitivo de cualquier fotógrafo que aspire a consolidarse en la industria profesional. Más que una simple acumulación masiva de imágenes almacenadas en un disco duro, un buen portafolio es una selección curada, coherente y rigurosa de las mejores obras que definen con claridad el estilo visual, la especialidad técnica y la identidad artística del autor frente a clientes y editores.</p>
+        <p>La regla de oro en la curaduría de un portafolio profesional es la calidad estricta por encima de la cantidad; es preferible mostrar una serie reducida de diez a quince imágenes de impacto absoluto que un catálogo extenso con altibajos técnicos. Las fotografías seleccionadas deben mantener una línea estética cohesionada en cuanto a tratamiento cromático, temática y lenguaje visual, estructurándose de manera que cuenten una historia memorable y profesional desde la primera hasta la última pieza expuesta.</p>
+        <table>
+            <tr>
+                <th>Criterio de Curaduría</th>
+                <th>Enfoque Estratégico</th>
+                <th>Objetivo Comercial Buscado</th>
+            </tr>
+            <tr>
+                <td>Calidad sobre Cantidad</td>
+                <td>Selección estricta de 10-15 obras maestras absolutas</td>
+                <td>Evita la fatiga visual del cliente y eleva el estándar percibido</td>
+            </tr>
+            <tr>
+                <td>Cohesión Estilística</td>
+                <td>Unificación de paleta cromática y lenguaje visual</td>
+                <td>Define claramente la especialidad profesional del fotógrafo</td>
+            </tr>
+            <tr>
+                <td>Estructura de Impacto</td>
+                <td>Iniciar y concluir con las dos mejores fotografías</td>
+                <td>Captura la atención inmediata y deja un recuerdo duradero</td>
+            </tr>
+        </table>
+        <ul>
+            <li>Filosofía de selección basada en el impacto visual y la excelencia técnica.</li>
+            <li>Eliminación de imágenes repetitivas o técnicamente dudosas de la muestra.</li>
+            <li>Cohesión de estilo y paleta cromática en la presentación general del trabajo.</li>
+            <li>Diseño de plataformas de exposición digital limpias, minimalistas y rápidas.</li>
+        </ul>
+    </div>
+
+    <!-- LECCIÓN 12 -->
+    <div class="lesson" id="lesson-12">
+        <h2>Lección 12: Salidas Profesionales y Ética en la Fotografía</h2>
+        <p>El cierre de este recorrido formativo integral conduce inevitablemente hacia la exploración de las diversas salidas profesionales que ofrece la industria fotográfica contemporánea, así como hacia la reflexión profunda sobre la ética en la práctica visual. Vivimos en una era digital donde la manipulación artificial de imágenes es accesible para cualquier usuario, lo que incrementa exponencialmente la responsabilidad del fotógrafo profesional en cuanto a la veracidad documental y el respeto por los derechos de autor.</p>
+        <p>Las oportunidades laborales abarcan desde el reportaje comercial, publicitario, de moda y corporativo hasta la autoría artística independiente y la docencia visual. En todas estas vertientes, el ejercicio ético de la profesión exige transparencia en la manipulación digital de noticias o documentales, el respeto riguroso por la propiedad intelectual de las obras ajenas y la protección de los derechos de imagen de las personas retratadas, consolidando la fotografía no solo como un oficio técnico, sino como un compromiso ético con la sociedad y la cultura.</p>
+        <table>
+            <tr>
+                <th>Ámbito Profesional</th>
+                <th>Mercado Objetivo Principal</th>
+                <th>Exigencia Ética Fundamental</th>
+            </tr>
+            <tr>
+                <td>Fotografía Documental / Periodística</td>
+                <td>Medios de comunicación y editoriales de noticias</td>
+                <td>Prohibición estricta de alterar la realidad o falsear contexto</td>
+            </tr>
+            <tr>
+                <td>Fotografía Comercial y Publicitaria</td>
+                <td>Agencias de marketing, marcas y grandes empresas</td>
+                <td>Cumplimiento de contratos de cesión de derechos y licencias</td>
+            </tr>
+            <tr>
+                <td>Fotografía de Autor y Artística</td>
+                <td>Galerías de arte, coleccionistas y exposiciones</td>
+                <td>Originalidad creativa, honestidad conceptual y autoría</td>
+            </tr>
+        </table>
+        <ul>
+            <li>Panorama actual de las salidas laborales en la industria fotográfica global.</li>
+            <li>Compromiso ético con la veracidad en el fotoperiodismo y la documentación.</li>
+            <li>Respeto por los derechos de autor, licencias comerciales y propiedad intelectual.</li>
+            <li>Protección legal de los derechos de imagen en retratos de espacios públicos.</li>
+        </ul>
+    </div>
+
+    <!-- NAVEGACIÓN -->
+    <div class="navigation">
+        <button id="prevBtn" onclick="changeLesson(-1)" disabled>Anterior</button>
+        <button id="nextBtn" onclick="changeLesson(1)">Siguiente</button>
+    </div>
+</div>
+
+<script>
+    let currentLesson = 1;
+    const totalLessons = 12;
+
+    function changeLesson(direction) {
+        document.getElementById(`lesson-${currentLesson}`).classList.remove('active');
+        currentLesson += direction;
+        document.getElementById(`lesson-${currentLesson}`).classList.add('active');
+        
+        document.getElementById('counter').innerText = `Lección ${currentLesson} de ${totalLessons}`;
+        
+        document.getElementById('prevBtn').disabled = currentLesson === 1;
+        document.getElementById('nextBtn').disabled = currentLesson === totalLessons;
+        
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+</script>
+
+</body>
+</html>
